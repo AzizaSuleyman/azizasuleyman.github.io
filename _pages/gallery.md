@@ -43,6 +43,16 @@ description: Life in pictures
   pointer-events: none;   /* keeps the video controls clickable */
 }
 
+.jgal .jcredit {
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+  background: #111;
+  color: #ddd;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  text-align: right;
+}
+
 .jgal .year {
   text-align: center;
   margin: 0 0 1.25rem;
@@ -65,69 +75,120 @@ description: Life in pictures
   <p class="lead year"> 2026 </p>
 
   <div class="jrow">
-    <figure style="--ar: 0.75">
-      <img src="/assets/img/Gallery/2026/2Dmotplastic-web.jpg" alt="2D MOT assembly in the cryostat" loading="lazy" decoding="async">
-      <figcaption>2D MOT mock-up in the cryostat</figcaption>
-    </figure>
-    <figure style="--ar: 1.3333">
-      <img src="/assets/img/Gallery/2026/2dmotattachment-web.jpg" alt="Attaching the 2D MOT" loading="lazy" decoding="async">
-      <figcaption>Attaching the 2D MOT</figcaption>
-    </figure>
-    <figure style="--ar: 2.0253">
-      <img src="/assets/img/Gallery/2026/2DMot-web.jpg" alt="First 2D MOT" loading="lazy" decoding="async">
-      <figcaption>First 2D MOT</figcaption>
-    </figure>
-    <figure style="--ar: 0.75">
-      <img src="/assets/img/Gallery/2026/CryoMOT-web.jpg" alt="The cryogenic MOT chamber" loading="lazy" decoding="async">
-      <figcaption>The cryogenic MOT chamber</figcaption>
-    </figure>
-    <figure style="--ar: 0.75">
-      <img src="/assets/img/Gallery/2026/Installing2DMot-web.jpg" alt="Installing the 2D MOT" loading="lazy" decoding="async">
-      <figcaption>Installing the 2D MOT</figcaption>
+    <figure style="--ar: 8.3462">
+      <img src="/assets/img/Gallery/2026/TweezerHybridLab-web.jpg" alt="HYBRID LAB, written in tweezers" loading="lazy" decoding="async">
+      <figcaption>HYBRID LAB, written in tweezers</figcaption>
     </figure>
   </div>
 
   <div class="jrow">
-    <figure style="--ar: 0.75">
-      <img src="/assets/img/Gallery/2026/Atoms-web.jpg" alt="Atoms in the chamber" loading="lazy" decoding="async">
-      <figcaption>Atoms</figcaption>
+    <figure style="--ar: 1.5294">
+      <img src="/assets/img/Gallery/2026/TweezerTree-web.jpg" alt="Happy holidays from the atoms" loading="lazy" decoding="async">
+      <figcaption>Happy holidays from the atoms</figcaption>
     </figure>
-    <figure style="--ar: 0.75">
-      <img src="/assets/img/Gallery/2026/CavitySmall-web.jpg" alt="The small cavity assembly" loading="lazy" decoding="async">
-      <figcaption>The cavity</figcaption>
-    </figure>
-    <figure style="--ar: 1.3333">
-      <img src="/assets/img/Gallery/2026/atomGlow-web.jpg" alt="Atoms glowing in the science chamber" loading="lazy" decoding="async">
-      <figcaption>Atom glow</figcaption>
+    <figure style="--ar: 1.5294">
+      <img src="/assets/img/Gallery/2026/TweezerSmiley-web.jpg" alt="The atoms are happy" loading="lazy" decoding="async">
+      <figcaption>The atoms are happy</figcaption>
     </figure>
     <figure style="--ar: 1.2865">
-      <img src="/assets/img/Gallery/2026/MOTsignal-web.jpg" alt="Camera image of the atom cloud" loading="lazy" decoding="async">
-      <figcaption>Atom cloud on the camera</figcaption>
+      <img src="/assets/img/Gallery/2026/MOTsignal-web.jpg" alt="Atoms imaged through the objective" loading="lazy" decoding="async">
+      <figcaption>Atoms imaged through the objective</figcaption>
     </figure>
-    <figure style="--ar: 1.1214">
-      <img src="/assets/img/Gallery/2026/SuspendedNanobeams-web.jpg" alt="Suspended nanobeams on a chip" loading="lazy" decoding="async">
-      <figcaption>Suspended nanobeams</figcaption>
+  </div>
+
+  <div class="jrow">
+    <figure style="--ar: 5.0455">
+      <img src="/assets/img/Gallery/2026/MOTtof-web.jpg" alt="Rb MOT inside the dilution fridge, expanding in time of flight" loading="lazy" decoding="async">
+      <figcaption>Rb MOT inside the dilution fridge, expanding in time of flight</figcaption>
+    </figure>
+  </div>
+
+  <div class="jrow">
+    <figure style="--ar: 1.3333">
+      <img src="/assets/img/Gallery/2026/Tiramisu-web.jpg" alt="Tiramisu break" loading="lazy" decoding="async">
+      <figcaption>Tiramisu break</figcaption>
     </figure>
     <figure style="--ar: 1.3333">
-      <img src="/assets/img/Gallery/2026/roomtemp-web.jpg" alt="The room-temperature experiment and the team" loading="lazy" decoding="async">
+      <img src="/assets/img/Gallery/2026/hackathon2-web.jpg" alt="Lab hackathon" loading="lazy" decoding="async">
+      <figcaption>Lab hackathon</figcaption>
+    </figure>
+  </div>
+
+  <div class="jrow">
+    <figure style="--ar: 1.1214">
+      <img src="/assets/img/Gallery/2026/SuspendedNanobeams-web.jpg" alt="Suspended nanobeams" loading="lazy" decoding="async">
+      <figcaption>Suspended nanobeams</figcaption>
+    </figure>
+    <figure style="--ar: 2.3901">
+      <img src="/assets/img/Gallery/2026/NanobeamSEMs-web.jpg" alt="Electron micrographs of suspended nanobeam photonic crystal cavities" loading="lazy" decoding="async">
+    </figure>
+  </div>
+  <p class="jcredit">Suspended nanobeam photonic crystal cavities. Images from Yu group</p>
+
+  <div class="jrow">
+    <figure style="--ar: 1.3333">
+      <img src="/assets/img/Gallery/2026/MOTcelebration-web.jpg" alt="Celebrating the MOT" loading="lazy" decoding="async">
+      <figcaption>Celebrating the MOT</figcaption>
+    </figure>
+    <figure style="--ar: 0.75">
+      <img src="/assets/img/Gallery/2026/Atoms-web.jpg" alt="Atoms" loading="lazy" decoding="async">
+      <figcaption>Atoms</figcaption>
+    </figure>
+    <figure style="--ar: 1.3333">
+      <img src="/assets/img/Gallery/2026/atomGlow-web.jpg" alt="Atom glow" loading="lazy" decoding="async">
+      <figcaption>Atom glow</figcaption>
+    </figure>
+    <figure style="--ar: 0.75">
+      <img src="/assets/img/Gallery/2026/CavitySmall-web.jpg" alt="The cavity" loading="lazy" decoding="async">
+      <figcaption>The cavity</figcaption>
+    </figure>
+    <figure style="--ar: 1.227">
+      <img src="/assets/img/Gallery/2026/MOTgreen-web.jpg" alt="Through the infrared viewer" loading="lazy" decoding="async">
+      <figcaption>Through the infrared viewer</figcaption>
+    </figure>
+    <figure style="--ar: 1.3333">
+      <img src="/assets/img/Gallery/2026/roomtemp-web.jpg" alt="The room-temperature experiment" loading="lazy" decoding="async">
       <figcaption>The room-temperature experiment</figcaption>
     </figure>
   </div>
 
   <div class="jrow">
     <figure style="--ar: 0.7525">
-      <img src="/assets/img/Gallery/2026/Kayaking1.jpg" alt="Lab kayaking trip" loading="lazy" decoding="async">
-      <figcaption>Lab kayaking trip</figcaption>
-    </figure>
-    <figure style="--ar: 0.7525">
-      <img src="/assets/img/Gallery/2026/Kayaking2.jpg" alt="Lab kayaking trip" loading="lazy" decoding="async">
+      <img src="/assets/img/Gallery/2026/LunchLab-web.jpg" alt="Jupiter" loading="lazy" decoding="async">
+      <figcaption>Jupiter</figcaption>
     </figure>
     <figure style="--ar: 1.3333">
       <img src="/assets/img/Gallery/2026/Kayaking3.jpg" alt="Lab kayaking trip" loading="lazy" decoding="async">
     </figure>
     <figure style="--ar: 0.7525">
-      <img src="/assets/img/Gallery/2026/LunchLab-web.jpg" alt="Lab lunch at Jupiter" loading="lazy" decoding="async">
-      <figcaption>Jupiter</figcaption>
+      <img src="/assets/img/Gallery/2026/Kayaking2.jpg" alt="Lab kayaking trip" loading="lazy" decoding="async">
+    </figure>
+    <figure style="--ar: 0.7525">
+      <img src="/assets/img/Gallery/2026/Kayaking1.jpg" alt="Lab kayaking trip" loading="lazy" decoding="async">
+      <figcaption>Lab kayaking trip</figcaption>
+    </figure>
+  </div>
+
+  <div class="jrow">
+    <figure style="--ar: 0.75">
+      <img src="/assets/img/Gallery/2026/CryoMOT-web.jpg" alt="The cryogenic MOT chamber" loading="lazy" decoding="async">
+      <figcaption>The cryogenic MOT chamber</figcaption>
+    </figure>
+    <figure style="--ar: 2.0253">
+      <img src="/assets/img/Gallery/2026/2DMot-web.jpg" alt="First 2D MOT" loading="lazy" decoding="async">
+      <figcaption>First 2D MOT</figcaption>
+    </figure>
+    <figure style="--ar: 0.75">
+      <img src="/assets/img/Gallery/2026/Installing2DMot-web.jpg" alt="Installing the 2D MOT" loading="lazy" decoding="async">
+      <figcaption>Installing the 2D MOT</figcaption>
+    </figure>
+    <figure style="--ar: 1.3333">
+      <img src="/assets/img/Gallery/2026/2dmotattachment-web.jpg" alt="Attaching the 2D MOT" loading="lazy" decoding="async">
+      <figcaption>Attaching the 2D MOT</figcaption>
+    </figure>
+    <figure style="--ar: 0.75">
+      <img src="/assets/img/Gallery/2026/2Dmotplastic-web.jpg" alt="2D MOT mock-up in the cryostat" loading="lazy" decoding="async">
+      <figcaption>2D MOT mock-up in the cryostat</figcaption>
     </figure>
   </div>
 
