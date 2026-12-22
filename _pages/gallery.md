@@ -100,6 +100,14 @@ description: Life in pictures
       <img src="/assets/img/Gallery/2026/atomGlow-web.jpg" alt="Atoms glowing in the science chamber" loading="lazy" decoding="async">
       <figcaption>Atom glow</figcaption>
     </figure>
+    <figure style="--ar: 1.2865">
+      <img src="/assets/img/Gallery/2026/MOTsignal-web.jpg" alt="Camera image of the atom cloud" loading="lazy" decoding="async">
+      <figcaption>Atom cloud on the camera</figcaption>
+    </figure>
+    <figure style="--ar: 1.1214">
+      <img src="/assets/img/Gallery/2026/SuspendedNanobeams-web.jpg" alt="Suspended nanobeams on a chip" loading="lazy" decoding="async">
+      <figcaption>Suspended nanobeams</figcaption>
+    </figure>
     <figure style="--ar: 1.3333">
       <img src="/assets/img/Gallery/2026/roomtemp-web.jpg" alt="The room-temperature experiment and the team" loading="lazy" decoding="async">
       <figcaption>The room-temperature experiment</figcaption>
