@@ -60,6 +60,15 @@ description: Life in pictures
 
 @media (max-width: 767.98px) {
   .jgal figure   { flex: 1 1 50%; }
+  /* very wide strips get a full row, with the label under the picture, not over it */
+  .jgal figure.wide            { flex: 1 1 100%; aspect-ratio: auto; }
+  .jgal figure.wide img        { height: auto; aspect-ratio: var(--ar); }
+  .jgal figure.wide figcaption { position: static; background: #111; padding: 0.4rem 0.6rem; text-shadow: none; }
+  /* rows marked keep stay on one line on phones, like on desktop */
+  .jgal .jrow.keep figure            { flex: var(--ar) 1 0; aspect-ratio: var(--ar); }
+  .jgal .jrow.keep figcaption        { font-size: 0.62rem; padding: 0.9rem 0.35rem 0.3rem; }
+  /* a picture left alone at the end of a row should not tower over the rest */
+  .jgal .jrow figure:last-child:nth-child(odd):not(.wide):not(:only-child) { aspect-ratio: 1.6; }
   .jgal figcaption { font-size: 0.75rem; padding: 1.25rem 0.6rem 0.5rem; }
 }
 </style>
@@ -75,13 +84,13 @@ description: Life in pictures
   <p class="lead year"> 2026 </p>
 
   <div class="jrow">
-    <figure style="--ar: 8.3462">
+    <figure class="wide" style="--ar: 8.3462">
       <img src="/assets/img/Gallery/2026/TweezerHybridLab-web.jpg" alt="HYBRID LAB, written in tweezers" loading="lazy" decoding="async">
       <figcaption>HYBRID LAB, written in tweezers</figcaption>
     </figure>
   </div>
 
-  <div class="jrow">
+  <div class="jrow keep">
     <figure style="--ar: 1.5294">
       <img src="/assets/img/Gallery/2026/TweezerTree-web.jpg" alt="Happy holidays from the atoms" loading="lazy" decoding="async">
       <figcaption>Happy holidays from the atoms</figcaption>
@@ -97,9 +106,20 @@ description: Life in pictures
   </div>
 
   <div class="jrow">
-    <figure style="--ar: 5.0455">
+    <figure class="wide" style="--ar: 5.0455">
       <img src="/assets/img/Gallery/2026/MOTtof-web.jpg" alt="Rb MOT inside the dilution fridge, expanding in time of flight" loading="lazy" decoding="async">
       <figcaption>Rb MOT inside the dilution fridge, expanding in time of flight</figcaption>
+    </figure>
+  </div>
+
+  <div class="jrow">
+    <figure style="--ar: 1.3333">
+      <img src="/assets/img/Gallery/2026/CircuitPackage-web.jpg" alt="A superconducting circuit package with microwave connectors, seen through a window in the fridge" loading="lazy" decoding="async">
+      <figcaption>Superconducting circuits</figcaption>
+    </figure>
+    <figure style="--ar: 0.7756">
+      <img src="/assets/img/Gallery/2026/CircuitsFridge-web.jpg" alt="Microwave wiring and circuit packages mounted under the cold plate of the dilution fridge" loading="lazy" decoding="async">
+      <figcaption>Microwave wiring in the fridge</figcaption>
     </figure>
   </div>
 
@@ -114,7 +134,7 @@ description: Life in pictures
     </figure>
   </div>
 
-  <div class="jrow">
+  <div class="jrow keep">
     <figure style="--ar: 1.1214">
       <img src="/assets/img/Gallery/2026/SuspendedNanobeams-web.jpg" alt="Suspended nanobeams" loading="lazy" decoding="async">
       <figcaption>Suspended nanobeams</figcaption>
