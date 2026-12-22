@@ -167,8 +167,8 @@ description: Life in pictures
       <figcaption>Through the infrared viewer</figcaption>
     </figure>
     <figure style="--ar: 1.3333">
-      <img src="/assets/img/Gallery/2026/roomtemp-web.jpg" alt="The room-temperature experiment" loading="lazy" decoding="async">
-      <figcaption>The room-temperature experiment</figcaption>
+      <img src="/assets/img/Gallery/2026/roomtemp-web.jpg" alt="The atom-nanophotonics experiment" loading="lazy" decoding="async">
+      <figcaption>The atom-nanophotonics experiment</figcaption>
     </figure>
   </div>
 
