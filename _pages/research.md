@@ -57,36 +57,41 @@ interferometry, and searches for signatures of dark matter and gravity.
 
 In our group we work with multiple qubit platforms because the central challenge is getting fundamentally different quantum systems to *talk to each other*. Some of the systems we are working on right now are trapped neutral atoms, superconducting circuits and nanophotonics. In the past we have also worked on Silicon vacancy (SiV) defects in diamond nanophotonic cavities.
 
-**Thrust 1: “quantum motherboard.”** We build architectures that link superconducting circuits and neutral-atom arrays inside a cryogenic environment, combining ultrafast control and measurement with long-lived, programmable memory.
+<h3 class="mt-5">Thrust 1: the quantum motherboard</h3>
 
-**Thrust 2: Long-distance entanglement factories.** We develop nanophotonic interfaces to neutral-atom arrays that generate atom–photon entanglement directly in the visible and telecom band for distribution through deployed fiber networks, with robust atomic nodes for local storage and processing.
+<p>We build architectures that link superconducting circuits and neutral-atom arrays inside a cryogenic environment, combining ultrafast control and measurement with long-lived, programmable memory. We integrate superconducting (transmon) processors with neutral-atom arrays via mmWave interconnects, aiming for modular quantum machines. The atoms provide seconds-long coherence and reconfigurable connectivity, while the transmons supply sub-microsecond-scale gate speeds and rapid readout: together they form a hybrid platform that surpasses either system alone.</p>
 
-<!-- Entanglement Factories figure (place image at assets/img/pages/EntanglementFactories.png) -->
-
-
-<div class="row">
-  <div class="col-lg-5 col-md-6 mx-auto d-flex">
-    <div class="card h-100" style="padding: 5px;" data-background="full">
-      <img class="card-img-top" src="/assets/img/pages/AtomTransmon.jpg" alt="Card image cap">
-      <div class="card-body" style="padding-bottom: 0.75rem;">
-        <h4 class="card-title"> Quantum motherboard: superconducting circuits + neutral atoms </h4>
-        <p class="card-text">
-          We integrate superconducting (transmon) processors with neutral-atom arrays via mmWave interconnects, aiming for modular quantum machines that combine fast feedforward and measurement with long-lived, reconfigurable memory. The atoms provide seconds-long coherence and reconfigurable connectivity, while the transmons supply sub-microsecond-scale gate speeds and rapid readout—together forming a hybrid platform that surpasses either system alone.
-        </p>
-      </div>
-    </div>
+<div class="row mt-4 mb-5">
+  <div class="col-md-6 mb-4">
+    <figure class="mb-0">
+      <img src="/assets/img/pages/home-motherboard.jpg" class="img-fluid rounded" alt="Copper atom-trap assembly installed in the optical dilution refrigerator, with an inset of the rubidium MOT">
+      <figcaption class="text-muted mt-2" style="font-size:0.85rem;">The apparatus today: the atom-trap assembly installed in our optical dilution refrigerator. Inset: the rubidium cloud trapped inside it.</figcaption>
+    </figure>
   </div>
+  <div class="col-md-6 mb-4">
+    <figure class="mb-0">
+      <img src="/assets/img/pages/QuantumMotherboard.jpg" class="img-fluid rounded" alt="Concept: a neutral-atom array as programmable quantum memory and a superconducting processor at 10 mK inside one dilution refrigerator, linked by millimeter-wave photons and a Bell-state measurement; atoms are loaded from an atom source outside the fridge">
+      <figcaption class="text-muted mt-2" style="font-size:0.85rem;">The concept: a heterogeneous quantum motherboard. A neutral-atom array (programmable quantum memory) and a superconducting circuit (fast quantum processor) sit in one refrigerator and are entangled through millimeter-wave photons.</figcaption>
+    </figure>
+  </div>
+</div>
 
-  <div class="col-lg-5 col-md-6 mx-auto d-flex">
-    <div class="card h-100" style="padding: 5px;" data-background="full">
-      <img class="card-img-top" src="/assets/img/pages/RoomTempExperiment.jpg" alt="Card image cap">
-      <div class="card-body" style="padding-bottom: 0.75rem;">
-        <h4 class="card-title"> Visible and telecom atom–photon interfaces with nanophotonic cavities </h4>
-        <p class="card-text">
-          We develop nanophotonic cavity–array interfaces that generate <strong>high-rate atom–photon entanglement</strong>, linking <strong>visible</strong> atomic photons to the <strong>telecom band</strong> for scalable, low-loss entanglement distribution over fiber, while the atoms serve as robust local quantum nodes for sensing and computation.
-        </p>
-      </div>
-    </div>
+<h3 class="mt-5">Thrust 2: long-distance entanglement factories</h3>
+
+<p>We develop nanophotonic cavity interfaces to neutral-atom arrays that generate <strong>high-rate atom–photon entanglement</strong>, linking <strong>visible</strong> atomic photons to the <strong>telecom band</strong> for scalable, low-loss entanglement distribution over deployed fiber networks, while the atoms serve as robust local quantum nodes for storage, sensing and computation.</p>
+
+<div class="row mt-4 mb-4">
+  <div class="col-md-6 mb-4">
+    <figure class="mb-0">
+      <img src="/assets/img/pages/home-entanglement.jpg" class="img-fluid rounded" alt="The atom-nanophotonics vacuum chamber with a glowing rubidium cloud, with insets of a tweezer array and suspended nanobeam cavities">
+      <figcaption class="text-muted mt-2" style="font-size:0.85rem;">The apparatus today: the atom-nanophotonics experiment. Insets: atoms in an optical tweezer array, and suspended nanobeam cavities.</figcaption>
+    </figure>
+  </div>
+  <div class="col-md-6 mb-4">
+    <figure class="mb-0">
+      <img src="/assets/img/pages/RoomTempExperiment.jpg" class="img-fluid rounded" alt="Concept: an atom array coupled to an array of nanophotonic cavities on a chip, with photons collected into fibers">
+      <figcaption class="text-muted mt-2" style="font-size:0.85rem;">The concept: an atom array coupled to nanophotonic cavities on a chip, with photons collected into optical fiber.</figcaption>
+    </figure>
   </div>
 </div>
 

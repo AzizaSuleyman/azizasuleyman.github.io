@@ -90,7 +90,7 @@ description: Life in pictures
     </figure>
   </div>
 
-  <div class="jrow keep">
+  <div class="jrow">
     <figure style="--ar: 1.5294">
       <img src="/assets/img/Gallery/2026/TweezerTree-web.jpg" alt="Happy holidays from the atoms" loading="lazy" decoding="async">
       <figcaption>Happy holidays from the atoms</figcaption>
@@ -103,12 +103,9 @@ description: Life in pictures
       <img src="/assets/img/Gallery/2026/MOTsignal-web.jpg" alt="Atoms imaged through the objective" loading="lazy" decoding="async">
       <figcaption>Atoms imaged through the objective</figcaption>
     </figure>
-  </div>
-
-  <div class="jrow">
-    <figure class="wide" style="--ar: 5.0455">
-      <img src="/assets/img/Gallery/2026/MOTtof-web.jpg" alt="Rb MOT inside the dilution fridge, expanding in time of flight" loading="lazy" decoding="async">
-      <figcaption>Rb MOT inside the dilution fridge, expanding in time of flight</figcaption>
+    <figure style="--ar: 1.1571">
+      <img src="/assets/img/NewsContent/2026-10-26/FirstCryoMOT.jpg" alt="Rubidium MOT inside the dilution fridge, fed by a stream of atoms from the 2D MOT" loading="lazy" decoding="async">
+      <figcaption>First cryo MOT in the dil fridge</figcaption>
     </figure>
   </div>
 
@@ -121,9 +118,6 @@ description: Life in pictures
       <img src="/assets/img/Gallery/2026/CircuitsFridge-web.jpg" alt="Microwave wiring and circuit packages mounted under the cold plate of the dilution fridge" loading="lazy" decoding="async">
       <figcaption>Microwave wiring in the fridge</figcaption>
     </figure>
-  </div>
-
-  <div class="jrow">
     <figure style="--ar: 1.3333">
       <img src="/assets/img/Gallery/2026/Tiramisu-web.jpg" alt="Tiramisu break" loading="lazy" decoding="async">
       <figcaption>Tiramisu break</figcaption>
@@ -152,7 +146,7 @@ description: Life in pictures
     </figure>
     <figure style="--ar: 0.75">
       <img src="/assets/img/Gallery/2026/Atoms-web.jpg" alt="Atoms" loading="lazy" decoding="async">
-      <figcaption>Atoms</figcaption>
+      <figcaption>First MOT</figcaption>
     </figure>
     <figure style="--ar: 1.3333">
       <img src="/assets/img/Gallery/2026/atomGlow-web.jpg" alt="Atom glow" loading="lazy" decoding="async">
@@ -166,13 +160,13 @@ description: Life in pictures
       <img src="/assets/img/Gallery/2026/MOTgreen-web.jpg" alt="Through the infrared viewer" loading="lazy" decoding="async">
       <figcaption>Through the infrared viewer</figcaption>
     </figure>
+  </div>
+
+  <div class="jrow">
     <figure style="--ar: 1.3333">
       <img src="/assets/img/Gallery/2026/roomtemp-web.jpg" alt="The atom-nanophotonics experiment" loading="lazy" decoding="async">
       <figcaption>The atom-nanophotonics experiment</figcaption>
     </figure>
-  </div>
-
-  <div class="jrow">
     <figure style="--ar: 0.7525">
       <img src="/assets/img/Gallery/2026/LunchLab-web.jpg" alt="Jupiter" loading="lazy" decoding="async">
       <figcaption>Jupiter</figcaption>
@@ -225,9 +219,6 @@ description: Life in pictures
     <figure style="--ar: 0.75">
       <img src="/assets/img/Gallery/FridgeMireya.jpg" alt="Fridge installation" loading="lazy" decoding="async">
     </figure>
-  </div>
-
-  <div class="jrow">
     <figure style="--ar: 1.3281">
       <img src="/assets/img/Gallery/hiking5.JPG" alt="Hiking around campus" loading="lazy" decoding="async">
       <figcaption>Hiking around campus</figcaption>
